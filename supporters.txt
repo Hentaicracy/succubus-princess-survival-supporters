@@ -1,4 +1,4 @@
-[color="#FFFF00"]Hello World[/color]
+[color="#FF00FF"]Hello World[/color]
 [color="#FFFF00"]Hello World[/color]
 [color="#FFFF00"]Hello World[/color]
 [color="#FFFF00"]Hello World[/color]
