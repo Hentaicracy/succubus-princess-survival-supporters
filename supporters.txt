@@ -1,10 +1,10 @@
-[center][color=#FFE44D]L[/color][color=#F7DD50]e[/color][color=#EFD753]g[/color][color=#E8D157]e[/color][color=#E0CB5A]n[/color][color=#D8C55D]d[/color][color=#D1BF61]a[/color][color=#C9B964]r[/color][color=#C1B367]y[/color] [color=#B2A76E]H[/color][color=#AAA171]e[/color][color=#A39B75]r[/color][color=#9B9578]o[/color][/center]
+[center][color=#FFE44D]L[/color][color=#FDE457]e[/color][color=#FBE462]g[/color][color=#F9E46D]e[/color][color=#F7E478]n[/color][color=#F6E483]d[/color][color=#F4E48E]a[/color][color=#F2E499]r[/color][color=#F0E5A4]y[/color] [color=#EDE5BA]H[/color][color=#EBE5C5]e[/color][color=#E9E5D0]r[/color][color=#E7E5DB]o[/color][/center]
 [color="#FFFFFF"]There's no one here. Who knows? Maybe you'll be the first.[/color]
 
 [center][wave][color=#FF0000]F[/color][color=#DA0024]o[/color][color=#B60048]u[/color][color=#91006D]n[/color][color=#6D0091]d[/color][color=#4800B6]e[/color][color=#2400DA]r[/color][/wave][/center]
 [color="#FFFFFF"]There's no one here. Who knows? Maybe you'll be the first.[/color]
 
-[center][color="#78328F"]Hero[/color][/center]
+[center][color="#D56FF7"]Hero[/color][/center]
 [color="#FFFFFF"]There's no one here. Who knows? Maybe you'll be the first.[/color]
 
 [center][color="#FFFFFF"]Citizen[/color][/center]
